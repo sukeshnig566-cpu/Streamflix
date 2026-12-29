@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StreamFlix | Watch Movies</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">STREAM<span>FLIX</span></div>
+
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#trending">Trending</a>
+        <a href="#movies">Movies</a>
+        <a href="#series">TV Shows</a>
+        <a href="#mylist">My List</a>
+      </nav>
+
+      <div class="nav-right">
+        <input type="text" id="searchInput" placeholder="Search movies..." />
+        <div class="profile">S</div>
+      </div>
+    </header>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="featured">STREAMFLIX ORIGINAL</p>
+
+        <h1>THE LAST<br />KINGDOM</h1>
+
+        <div class="movie-info">
+          <span>2026</span>
+          <span>Action</span>
+          <span>2h 18m</span>
+          <span class="rating">★ 9.2</span>
+        </div>
+
+        <p class="description">
+          In a world where kingdoms fall and legends rise, one warrior must
+          fight to protect everything he believes in.
+        </p>
+
+        <div class="hero-buttons">
+          <button class="play-btn" onclick="playMovie()">▶ Play</button>
+
+          <button class="info-btn" onclick="showDetails('The Last Kingdom')">
+            ⓘ More Info
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-overlay"></div>
+    </section>
+
+    <!-- TRENDING -->
+
+    <section class="movie-section" id="trending">
+      <h2>Trending Now</h2>
+
+      <div class="movie-row" id="trendingRow"></div>
+    </section>
+
+    <!-- TOP 10 -->
+
+    <section class="movie-section">
+      <h2>Top 10 Movies Today</h2>
+
+      <div class="movie-row top-row" id="topRow"></div>
+    </section>
+
+    <!-- POPULAR MOVIES -->
+
+    <section class="movie-section" id="movies">
+      <h2>Popular on StreamFlix</h2>
+
+      <div class="movie-row" id="popularRow"></div>
+    </section>
+
+    <!-- TV SHOWS -->
+
+    <section class="movie-section" id="series">
+      <h2>Popular TV Shows</h2>
+
+      <div class="movie-row" id="seriesRow"></div>
+    </section>
+
+    <!-- CONTINUE WATCHING -->
+
+    <section class="movie-section">
+      <h2>Continue Watching</h2>
+
+      <div class="movie-row" id="continueRow"></div>
+    </section>
+
+    <!-- MY LIST -->
+
+    <section class="movie-section" id="mylist">
+      <h2>My List</h2>
+
+      <div class="movie-row" id="myListRow"></div>
+    </section>
+
+    <!-- DETAILS POPUP -->
+
+    <div class="modal" id="movieModal">
+      <div class="modal-content">
+        <button class="close-btn" onclick="closeModal()">✕</button>
+
+        <img id="modalImage" src="" alt="" />
+
+        <div class="modal-text">
+          <h2 id="modalTitle"></h2>
+
+          <p id="modalDescription"></p>
+
+          <button class="play-btn" onclick="playMovie()">▶ Play</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+      <h2>STREAMFLIX</h2>
+
+      <p>Unlimited entertainment. Anytime. Anywhere.</p>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#movies">Movies</a>
+        <a href="#series">TV Shows</a>
+        <a href="#mylist">My List</a>
+      </div>
+
+      <p class="copyright">© 2026 StreamFlix. Portfolio Demo Project.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
